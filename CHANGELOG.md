@@ -33,6 +33,32 @@ at the v0.11.0 cut per ADR-0008 §Discretion clause; operator decision 2026-06-0
 
 ## [Unreleased]
 
+## [0.40.0] — 2026-10-05
+
+### Added
+
+None.
+
+### Changed
+
+- **release machinery**: the release-toolkit PR gates now run from one `pr.yml`, and every pin moves to v0.66.0 (#963).
+
+### Fixed
+
+None.
+
+### Removed
+
+None.
+
+### Deprecated
+
+None.
+
+### Upgrade
+
+None.
+
 ## [0.39.2] — 2026-09-08
 
 ### Added
